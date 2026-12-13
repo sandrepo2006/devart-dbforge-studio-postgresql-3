@@ -66,3 +66,4 @@ Yes. Open Schema Comparison, pick the database as source and the script as targe
 DbForge Studio for PostgreSQL is a commercial product of Devart. PostgreSQL is a trademark of the PostgreSQL Community Association of Canada. Windows is a trademark of Microsoft Corporation.
 
 <!-- m:a988c7bd43 -->
+
